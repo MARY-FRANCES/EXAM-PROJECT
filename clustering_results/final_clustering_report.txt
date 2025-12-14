@@ -1,0 +1,36 @@
+CUSTOMER SEGMENTATION ANALYSIS REPORT
+======================================================================
+
+EXECUTIVE SUMMARY:
+------------------------------
+• Total customers analyzed: 23
+• Optimal number of segments: 2
+• Segmentation method: K-Means clustering
+• Key features used: Loyalty_Index_Normalized, Recency_Score, Engagement_Score...
+
+SEGMENT OVERVIEW:
+------------------------------
+
+Active Regulars (Cluster 0):
+  Size: 21 customers (91.3%)
+  Key Recommendations:
+    1. Create win-back campaign with special offers
+    2. Introduce entry-level products to increase engagement
+    3. Offer subscription model for regular purchases
+
+High-Value Loyalists (Cluster 1):
+  Size: 2 customers (8.7%)
+  Key Recommendations:
+    1. Implement VIP loyalty program with exclusive benefits
+    2. Encourage repeat purchase with loyalty points
+    3. Assign dedicated account manager for personalized service
+    4. Offer subscription model for regular purchases
+
+
+NEXT STEPS:
+------------------------------
+1. Implement targeted marketing campaigns for each segment
+2. Monitor segment migration over time
+3. Refine segments with additional behavioral data
+4. Test segment-specific pricing strategies
+5. Integrate segmentation into CRM system

@@ -1,0 +1,14 @@
+DATA PREPROCESSING REPORT
+==================================================
+
+Original Dataset Shape: 3928 rows × 20 columns
+After Cleaning: 3928 rows × 20 columns
+Duplicates Removed: 0
+
+ENCODING SUMMARY:
+One-Hot Encoded Columns: 3
+Label Encoded Columns: 6
+
+NORMALIZED COLUMNS:
+  • Purchase_Value
+  • Order_Frequency

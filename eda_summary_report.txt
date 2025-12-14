@@ -1,0 +1,40 @@
+EXPLORATORY DATA ANALYSIS - SUMMARY REPORT
+============================================================
+
+Dataset: 3,928 rows × 32 columns
+Analysis Date: 2025-12-13 16:55:41
+
+KEY FINDINGS:
+------------------------------
+
+Purchase_Value:
+  • Mean: 453,932.10
+  • Median: 21,600.00
+  • Std Dev: 2,135,919.94
+  • Skewness: 15.92
+
+Item Price:
+  • Mean: 7,643.26
+  • Median: 7,820.00
+  • Std Dev: 17,091.00
+  • Skewness: 20.76
+
+Total Price:
+  • Mean: 453,932.10
+  • Median: 21,600.00
+  • Std Dev: 2,135,919.94
+  • Skewness: 15.92
+
+RECOMMENDATIONS:
+------------------------------
+1. Check for outliers in high-value transactions
+2. Consider log transformation for skewed variables
+3. Investigate zero values in price columns
+4. Explore customer segments based on purchase behavior
+
+FILES CREATED:
+------------------------------
+• descriptive_statistics_all.csv
+• visualizations/*.png (histograms & boxplots)
+• visualizations/correlation_heatmap_key.png
+• visualizations/correlation_matrix_key_features.csv

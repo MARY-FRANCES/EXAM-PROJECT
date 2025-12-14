@@ -1,0 +1,3 @@
+Cluster,Loyalty_Index_Normalized,Recency_Score,Engagement_Score,Order_Frequency,Total_Revenue,Average_Order_Value,Unique_Items_Count,Cluster_Name,Size,Percentage
+0,2.1,76.1,29.2,0.0,0.0,100.0,0.0,Active Regulars,21,91.3
+1,96.4,99.1,88.4,100.0,100.0,0.0,100.0,High-Value Loyalists,2,8.7

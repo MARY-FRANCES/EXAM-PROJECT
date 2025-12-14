@@ -1,0 +1,4 @@
+Optimal number of clusters: 2
+Selected based on: Silhouette method
+Inertia at k=2: 75
+Silhouette score at k=2: 0.660
